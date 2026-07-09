@@ -13,6 +13,7 @@ Nada todavía — es un punto de partida para practicar:
 
 ## Cómo contribuir
 
-1. Crea una rama nueva a partir de `main`.
-2. Haz tu cambio.
-3. Abre un PR describiendo qué cambiaste y por qué.
+1. Clona el repositorio: `git clone https://github.com/RamonRdzHdz/practica-primer-pr.git`
+2. Crea una rama nueva a partir de `main`.
+3. Haz tu cambio.
+4. Abre un PR describiendo qué cambiaste y por qué.
